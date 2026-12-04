@@ -3948,16 +3948,16 @@
     },
     {
       "name": "triangle/database",
-      "version": "v2.1.0",
+      "version": "v2.1.1",
       "source": {
         "type": "git",
         "url": "https://github.com/Triangle-org/Database.git",
-        "reference": "04802a1beca69171c75381dddb6175fe55a20c9d"
+        "reference": "c560cc3a75032481123d9055f945e42f713db9e7"
       },
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/Triangle-org/Database/zipball/04802a1beca69171c75381dddb6175fe55a20c9d",
-        "reference": "04802a1beca69171c75381dddb6175fe55a20c9d",
+        "url": "https://api.github.com/repos/Triangle-org/Database/zipball/c560cc3a75032481123d9055f945e42f713db9e7",
+        "reference": "c560cc3a75032481123d9055f945e42f713db9e7",
         "shasum": ""
       },
       "require": {
@@ -4001,7 +4001,7 @@
         "issues": "https://github.com/Triangle-org/Database/issues",
         "source": "https://github.com/Triangle-org/Database"
       },
-      "time": "2026-11-22T22:22:27+00:00"
+      "time": "2026-12-04T18:54:29+00:00"
     },
     {
       "name": "triangle/engine",
