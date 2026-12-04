@@ -2,7 +2,6 @@ name: PHP package checks
 
 on:
   push:
-    branches: [main, master]
   pull_request:
     branches: [main, master]
   workflow_dispatch:
@@ -17,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php: ['8.2', '8.5']
+        php: ['8.4.1', '8.5']
     steps:
       - name: Checkout
         uses: actions/checkout@v7

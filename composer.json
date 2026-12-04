@@ -8,7 +8,7 @@
     "Framework",
     "HTTP"
   ],
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "authors": [
     {
       "role": "Developer",
@@ -28,16 +28,17 @@
     "source": "https://github.com/Triangle-org/Web"
   },
   "require": {
-    "php": "^8.2",
+    "php": "^8.4.1",
     "ext-curl": "*",
     "ext-json": "*",
-    "triangle/engine": "^8.1",
-    "triangle/engine-http": "^2.0",
-    "triangle/console": "^1.3",
-    "triangle/database": "^1.0",
-    "triangle/session": "^1.0",
+    "triangle/engine": "^9.0",
+    "triangle/engine-http": "^3.0",
+    "triangle/console": "^2.0",
+    "triangle/database": "^2.0",
+    "triangle/session": "^2.0",
     "triangle/view": "^2.0",
-    "triangle/events": "^1.0"
+    "triangle/events": "^2.0",
+    "vlucas/phpdotenv": "^5.6"
   },
   "suggest": {
     "ext-simplexml": "For XML Support",
@@ -45,10 +46,11 @@
   },
   "autoload": {
     "psr-4": {
-      "": "./"
+      "app\\": "app/"
     }
   },
   "scripts": {
+    "test": "php tests/http-smoke.php",
     "post-package-install": [
       "Triangle\\Engine\\Plugin::install"
     ],
@@ -61,7 +63,7 @@
   },
   "config": {
     "platform": {
-      "php": "8.2.0"
+      "php": "8.4.1"
     }
   }
 }

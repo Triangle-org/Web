@@ -1,4 +1,8 @@
 <?php
+/*
+ * Copyright © 2016-2026 Localzet Group. All rights reserved.
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
 
 /**
  * @package     Triangle View Component
@@ -30,7 +34,7 @@ use Triangle\View\Render\ThinkPHP;
 use Triangle\View\Render\Twig;
 
 return [
-    'handler' => match (env('VIEW_HANDLER', 'raw')) {
+    'handler' => match (triangle_env('VIEW_HANDLER', 'raw')) {
         'blade' => Blade::class,
         'raw' => Raw::class,
         'think' => ThinkPHP::class,

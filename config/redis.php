@@ -1,26 +1,30 @@
 <?php
+/*
+ * Copyright © 2016-2026 Localzet Group. All rights reserved.
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
 
 return [
-    'client' => env('REDIS_CLIENT', 'predis'),
+    'client' => triangle_env('REDIS_CLIENT', 'predis'),
 
     'options' => [
-        'cluster' => env('REDIS_CLUSTER', 'redis'),
-        'prefix' => env('REDIS_PREFIX', 'triangle_'),
+        'cluster' => triangle_env('REDIS_CLUSTER', 'redis'),
+        'prefix' => triangle_env('REDIS_PREFIX', 'triangle_'),
     ],
 
     'default' => [
-        'url' => env('REDIS_URL'),
-        'host' => env('REDIS_HOST', '127.0.0.1'),
-        'port' => env('REDIS_PORT', '6379'),
-        'password' => env('REDIS_PASSWORD'),
-        'database' => env('REDIS_DB', '0'),
+        'url' => triangle_env('REDIS_URL'),
+        'host' => triangle_env('REDIS_HOST', '127.0.0.1'),
+        'port' => triangle_env('REDIS_PORT', '6379'),
+        'password' => triangle_env('REDIS_PASSWORD'),
+        'database' => triangle_env('REDIS_DB', '0'),
     ],
 
     'cache' => [
-        'url' => env('REDIS_URL'),
-        'host' => env('REDIS_HOST', '127.0.0.1'),
-        'port' => env('REDIS_PORT', '6379'),
-        'password' => env('REDIS_PASSWORD'),
-        'database' => env('REDIS_DB_CACHE', '1'),
+        'url' => triangle_env('REDIS_URL'),
+        'host' => triangle_env('REDIS_HOST', '127.0.0.1'),
+        'port' => triangle_env('REDIS_PORT', '6379'),
+        'password' => triangle_env('REDIS_PASSWORD'),
+        'database' => triangle_env('REDIS_DB_CACHE', '1'),
     ],
 ];

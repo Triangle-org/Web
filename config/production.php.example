@@ -61,11 +61,11 @@ return [
         'connections' => [
             'mysql' => [
                 'driver' => 'mysql',
-                'host' => env('DB_HOST', '127.0.0.1'),
-                'port' => env('DB_PORT', 3306),
-                'database' => env('DB_DATABASE', 'triangle'),
-                'username' => env('DB_USERNAME', 'root'),
-                'password' => env('DB_PASSWORD', ''),
+                'host' => triangle_env('DB_HOST', '127.0.0.1'),
+                'port' => triangle_env('DB_PORT', 3306),
+                'database' => triangle_env('DB_DATABASE', 'triangle'),
+                'username' => triangle_env('DB_USERNAME', 'root'),
+                'password' => triangle_env('DB_PASSWORD', ''),
                 'charset' => 'utf8mb4',
                 'collation' => 'utf8mb4_unicode_ci',
                 'prefix' => '',
@@ -83,10 +83,10 @@ return [
         'default' => 'cache',
         'connections' => [
             'cache' => [
-                'host' => env('REDIS_HOST', '127.0.0.1'),
-                'password' => env('REDIS_PASSWORD', null),
-                'port' => env('REDIS_PORT', 6379),
-                'database' => env('REDIS_DATABASE', 0),
+                'host' => triangle_env('REDIS_HOST', '127.0.0.1'),
+                'password' => triangle_env('REDIS_PASSWORD', null),
+                'port' => triangle_env('REDIS_PORT', 6379),
+                'database' => triangle_env('REDIS_DATABASE', 0),
             ],
         ],
     ],

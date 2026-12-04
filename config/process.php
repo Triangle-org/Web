@@ -1,4 +1,8 @@
 <?php
+/*
+ * Copyright © 2016-2026 Localzet Group. All rights reserved.
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
 
 return [
     'monitor' => [
@@ -28,7 +32,7 @@ return [
             'options' => [
                 'enable_file_monitor' =>
                     is_unix() && !is_phar()
-                    && env('PROCESS_FILE_MONITOR', true)
+                    && triangle_env('PROCESS_FILE_MONITOR', true)
                     && !localzet\Server::$daemonize,
                 'enable_memory_monitor' => is_unix() && !is_phar(),
             ]
