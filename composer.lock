@@ -1284,16 +1284,16 @@
     },
     {
       "name": "localzet/console",
-      "version": "v2.3.0",
+      "version": "v2.3.1",
       "source": {
         "type": "git",
         "url": "https://github.com/localzet/Console.git",
-        "reference": "52d1fcd82248bdb78dd78575814ec1b136495d7a"
+        "reference": "55ab8d3c99ce35d5d2a79f5be31f1340f59e678c"
       },
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/localzet/Console/zipball/52d1fcd82248bdb78dd78575814ec1b136495d7a",
-        "reference": "52d1fcd82248bdb78dd78575814ec1b136495d7a",
+        "url": "https://api.github.com/repos/localzet/Console/zipball/55ab8d3c99ce35d5d2a79f5be31f1340f59e678c",
+        "reference": "55ab8d3c99ce35d5d2a79f5be31f1340f59e678c",
         "shasum": ""
       },
       "require": {
@@ -1340,7 +1340,7 @@
           "type": "github"
         }
       ],
-      "time": "2026-11-21T17:24:01+00:00"
+      "time": "2026-12-04T18:25:36+00:00"
     },
     {
       "name": "localzet/server",
@@ -4005,16 +4005,16 @@
     },
     {
       "name": "triangle/engine",
-      "version": "v9.0.0",
+      "version": "v9.0.1",
       "source": {
         "type": "git",
         "url": "https://github.com/Triangle-org/Engine.git",
-        "reference": "4a6dcc03347929a28d44d8b5899bfcae5a98b709"
+        "reference": "57701fbeeade4b326f49d463509ea1ac0d3ac67a"
       },
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/Triangle-org/Engine/zipball/4a6dcc03347929a28d44d8b5899bfcae5a98b709",
-        "reference": "4a6dcc03347929a28d44d8b5899bfcae5a98b709",
+        "url": "https://api.github.com/repos/Triangle-org/Engine/zipball/57701fbeeade4b326f49d463509ea1ac0d3ac67a",
+        "reference": "57701fbeeade4b326f49d463509ea1ac0d3ac67a",
         "shasum": ""
       },
       "require": {
@@ -4081,7 +4081,7 @@
         "email": "support@localzet.com",
         "source": "https://github.com/Triangle-org/Engine"
       },
-      "time": "2026-11-20T06:19:47+00:00"
+      "time": "2026-12-04T18:32:50+00:00"
     },
     {
       "name": "triangle/engine-http",
@@ -4378,16 +4378,16 @@
     },
     {
       "name": "triangle/view",
-      "version": "v2.1.0",
+      "version": "v2.1.1",
       "source": {
         "type": "git",
         "url": "https://github.com/Triangle-org/View.git",
-        "reference": "975bcb76b7a768fa87b2ce6c5092445b3ddc5701"
+        "reference": "e91ee5c4960e1cf0388e0df9e172a60f8a7aab78"
       },
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/Triangle-org/View/zipball/975bcb76b7a768fa87b2ce6c5092445b3ddc5701",
-        "reference": "975bcb76b7a768fa87b2ce6c5092445b3ddc5701",
+        "url": "https://api.github.com/repos/Triangle-org/View/zipball/e91ee5c4960e1cf0388e0df9e172a60f8a7aab78",
+        "reference": "e91ee5c4960e1cf0388e0df9e172a60f8a7aab78",
         "shasum": ""
       },
       "require": {
@@ -4437,7 +4437,7 @@
         "issues": "https://github.com/Triangle-org/View/issues",
         "source": "https://github.com/Triangle-org/View"
       },
-      "time": "2026-11-21T00:57:53+00:00"
+      "time": "2026-12-04T18:33:02+00:00"
     },
     {
       "name": "vlucas/phpdotenv",
