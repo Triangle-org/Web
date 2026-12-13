@@ -1344,16 +1344,16 @@
     },
     {
       "name": "localzet/server",
-      "version": "v7.5.0",
+      "version": "v7.6.0",
       "source": {
         "type": "git",
         "url": "https://github.com/localzet/Server.git",
-        "reference": "f21ab4f89237a5d26da9fc860d4610d3edda96f1"
+        "reference": "46ff7e64d81ca8d1ca131e6a8f6b530ffda79ff6"
       },
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/localzet/Server/zipball/f21ab4f89237a5d26da9fc860d4610d3edda96f1",
-        "reference": "f21ab4f89237a5d26da9fc860d4610d3edda96f1",
+        "url": "https://api.github.com/repos/localzet/Server/zipball/46ff7e64d81ca8d1ca131e6a8f6b530ffda79ff6",
+        "reference": "46ff7e64d81ca8d1ca131e6a8f6b530ffda79ff6",
         "shasum": ""
       },
       "require": {
@@ -1374,6 +1374,7 @@
         "ext-sockets": "Socket tuning and zero-downtime hot-upgrade descriptor passing.",
         "ext-swoole": "Optional native Swoole coroutine event backend.",
         "ext-swow": "Optional native Swow coroutine event backend.",
+        "localzet/console": "Optional Symfony CLI commands and an interactive status dashboard (PHP 8.4.1+).",
         "localzet/events": "Optional Localzet lifecycle event bus integration.",
         "mongodb/mongodb": "MongoDB-backed HTTP sessions.",
         "revolt/event-loop": "Fiber-based event loop backend and non-blocking Timer::sleep()."
@@ -1381,7 +1382,7 @@
       "type": "library",
       "extra": {
         "branch-alias": {
-          "dev-main": "7.5.x-dev"
+          "dev-main": "7.6.x-dev"
         }
       },
       "autoload": {
@@ -1427,7 +1428,7 @@
           "type": "github"
         }
       ],
-      "time": "2026-12-09T12:56:31+00:00"
+      "time": "2026-12-13T10:03:23+00:00"
     },
     {
       "name": "monolog/monolog",
